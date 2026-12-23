@@ -50,7 +50,7 @@ class QuerySchemaTests(unittest.TestCase):
             dest.parent.mkdir(parents=True)
             shutil.copyfile(src, dest)
         query_schema.build()
-        self.assertEqual(self.output.read_text(), (ROOT / OUTPUT).read_text())
+        self.assertEqual(self.output.read_bytes(), (ROOT / OUTPUT).read_bytes())
 
 
 if __name__ == "__main__":
